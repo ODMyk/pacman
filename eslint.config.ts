@@ -1,5 +1,6 @@
 import typescriptEslint from 'typescript-eslint';
 
+import stylistic from '@stylistic/eslint-plugin';
 import importPlugin from 'eslint-plugin-import';
 import prettierPlugin from 'eslint-plugin-prettier';
 
@@ -26,6 +27,7 @@ export default defineConfig([
             import: importPlugin,
             '@typescript-eslint': typescriptEslint.plugin,
             prettier: prettierPlugin,
+            '@stylistic': stylistic
         },
         settings: {
             "import/resolver": {
@@ -82,6 +84,39 @@ export default defineConfig([
                 },
             ],
             "import/no-duplicates": "off",
+            "@stylistic/padding-line-between-statements": [
+                'error',
+                {
+                    "blankLine": "always",
+                    "prev": "multiline-expression",
+                    "next": "*",
+                },
+                {
+                    "blankLine": "always",
+                    "prev": "*",
+                    "next": "multiline-expression",
+                },
+                {
+                    "blankLine": "always",
+                    "prev": "*",
+                    "next": "if",
+                },
+                {
+                    "blankLine": "always",
+                    "prev": "if",
+                    "next": "*",
+                },
+                {
+                    "blankLine": "always",
+                    "prev": "*",
+                    "next": "try",
+                },
+                {
+                    "blankLine": "always",
+                    "prev": "try",
+                    "next": "*",
+                },
+            ],
         },
     },
 ]);

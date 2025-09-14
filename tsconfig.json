@@ -32,6 +32,12 @@
       ],
       "@objects/*": [
         "./src/objects/*"
+      ],
+      "@domain/*": [
+        "./src/domain/*"
+      ],
+      "@constants/*": [
+        "./src/constants/*"
       ]
     }
   },
