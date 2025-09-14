@@ -1,0 +1,56 @@
+{
+  "frames": {
+    "normal": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 64
+      }
+    },
+    "selected": {
+      "frame": {
+        "x": 0,
+        "y": 32,
+        "w": 128,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 64
+      }
+    }
+  },
+  "meta": {
+    "app": "Phaser Editor 2D - Texture Packer",
+    "version": "1.0",
+    "image": "menu_button_atlas.png",
+    "format": "RGBA",
+    "size": {
+      "w": 128,
+      "h": 64
+    },
+    "scale": "1"
+  }
+}
+

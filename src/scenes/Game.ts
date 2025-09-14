@@ -1,6 +1,8 @@
+import { MAIN_MENU_SCENE_NAME } from "./MainMenu";
+
 export class Game extends Phaser.Scene {
   constructor() {
-    super("Game");
+    super(GAME_SCENE_NAME);
   }
 
   create() {
@@ -12,12 +14,17 @@ export class Game extends Phaser.Scene {
         { fontStyle: "Bold" },
       )
       .setOrigin(0.5);
+
     const backspaceKey = this.input.keyboard?.addKey(
       Phaser.Input.Keyboard.KeyCodes.BACKSPACE,
     );
+
     backspaceKey?.on("down", () => {
-      this.scene.stop("Game");
-      this.scene.start("MainMenu");
+      console.log("backspace");
+      this.scene.stop(GAME_SCENE_NAME);
+      this.scene.start(MAIN_MENU_SCENE_NAME);
     });
   }
 }
+
+export const GAME_SCENE_NAME = "Game";
