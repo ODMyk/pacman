@@ -1,4 +1,8 @@
-import { MENU_BUTTON_ATLAS_KEY } from "../constants/keys";
+import {
+  CONFIG_DIFFICLUTY_KEY,
+  MENU_BUTTON_ATLAS_KEY,
+} from "../constants/keys";
+import type { Difficulty } from "../domain/Difficulty";
 import { MenuButton } from "../objects/MenuButton";
 
 export class MainMenu extends Phaser.Scene {
@@ -34,11 +38,38 @@ export class MainMenu extends Phaser.Scene {
   }
 
   create() {
+    this.add
+      .text(
+        this.cameras.main.centerX,
+        this.cameras.main.centerY - 90,
+        "Pacman",
+        {
+          fontFamily: "Pixelify Sans",
+          fontSize: "64px",
+          color: "#FFBF00",
+          align: "center",
+        },
+      )
+      .setOrigin(0.5);
+
+    this.add
+      .text(
+        this.cameras.main.centerX,
+        this.cameras.main.centerY - 40,
+        this.registry.get(CONFIG_DIFFICLUTY_KEY) as Difficulty,
+        {
+          fontFamily: "Pixelify Sans",
+          fontSize: "24px",
+          align: "center",
+        },
+      )
+      .setOrigin(0.5);
+
     this.buttons.push(
       new MenuButton(
         this,
         this.cameras.main.centerX,
-        this.cameras.main.centerY + 150,
+        this.cameras.main.centerY + 50,
         "Play",
         () => {
           this.destroy();
@@ -51,7 +82,7 @@ export class MainMenu extends Phaser.Scene {
       new MenuButton(
         this,
         this.cameras.main.centerX,
-        this.cameras.main.centerY + 230,
+        this.cameras.main.centerY + 150,
         "Options",
         () => {
           this.destroy();

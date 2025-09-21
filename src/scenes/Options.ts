@@ -1,6 +1,5 @@
 import { CONFIG_DIFFICLUTY_KEY } from "@constants/keys";
 import { Difficulty } from "@domain/Difficulty";
-
 import { MenuButton } from "@objects/MenuButton";
 
 import { MAIN_MENU_SCENE_NAME } from "./MainMenu";
